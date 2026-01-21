@@ -1,0 +1,13 @@
+# Log files
+*.log
+logs.json
+
+# Environment files
+.env
+
+# Backup files
+backups/
+
+# OS-specific
+.DS_Store
+Thumbs.db
